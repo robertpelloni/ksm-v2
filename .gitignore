@@ -39,3 +39,8 @@ kshootmania/App/VERSION
 *.dylib
 *.so
 node_modules/
+
+# Build logs + JVM crash dumps (never track)
+*.log
+hs_err_pid*.log
+replay_pid*.log
